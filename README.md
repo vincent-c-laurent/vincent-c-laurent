@@ -1,13 +1,20 @@
 # Vincent Laurent
 
-Backend software engineer in Jakarta. At work I build data pipelines and services in Go, Java and Python. That code belongs to my employers, so you cannot see it here.
+I'm a backend software engineer in Jakarta. At work I build data pipelines and services in Go, Java and Python. That code belongs to my employers, so it isn't on GitHub.
 
-You can see these samples. I build them with AI agents, on public or generated data. None of it is client work.
+These are samples of my own. They use public or generated data, and none of them is client work.
 
-| Repository | What it does |
+| Sample | What it does |
 | --- | --- |
-| [payment-webhook-service](https://github.com/vincent-c-laurent/payment-webhook-service) | Go. One row per payment, even with repeats, forgeries and a crash |
-| [mcp-safe-database](https://github.com/vincent-c-laurent/mcp-safe-database) | Python. An AI assistant reads the columns you list and nothing else |
-| [price-change-monitor](https://github.com/vincent-c-laurent/price-change-monitor) | Python. Stops before it publishes a bad file |
+| [payment-webhook-service](https://github.com/vincent-c-laurent/payment-webhook-service) | Records each payment once, even when the message arrives twice, is forged, or the server crashes halfway. Go and PostgreSQL. |
+| [mcp-safe-database](https://github.com/vincent-c-laurent/mcp-safe-database) | Lets an AI assistant answer questions from a database, but only from the columns you allow. Python and PostgreSQL. |
+| [price-change-monitor](https://github.com/vincent-c-laurent/price-change-monitor) | Tracks prices on a website, and stops before it publishes a file that looks wrong. Python. |
 
-You can try these on [vincent-laurent.cv](https://vincent-laurent.cv). Five more samples are there too: Excel reports, company research, an economics brief, a cash forecast and a trading study.
+You can try these three on [vincent-laurent.cv](https://vincent-laurent.cv), with six more:
+
+- Website leads that stopped getting lost
+- PDF invoices turned into a checked list
+- Bank payments matched to invoices and bills
+- Company research with a source for every fact
+- A messy sales export cleaned up
+- A cash forecast in Excel
